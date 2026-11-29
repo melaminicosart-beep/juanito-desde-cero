@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Estudio Juanito · Juanito desde Cero</title><meta name="description" content="Estudio Juanito: las películas hechas por Juanito y la comunidad de Juanito desde Cero. Película 1: Capitán Cartón vs Doctor Tijeras. Película 2: Cartón Man 2, la venganza del Doctor Tijeras."><meta property="og:title" content="Estudio Juanito"><meta property="og:image" content="poster.jpg">
+<title>Estudio Juanito · Juanito desde Cero</title><meta name="description" content="Estudio Juanito: las películas hechas por Juanito y la comunidad de Juanito desde Cero. Película 1: Capitán Cartón vs Doctor Tijeras. Película 2: Cartón Man 2, la venganza del Doctor Tijeras. Película 3: Cazadores de Tormentas (en rodaje)."><meta property="og:title" content="Estudio Juanito"><meta property="og:image" content="poster.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -21,7 +21,7 @@ nav .links{display:flex;gap:18px;font-size:14px;color:#ddd}
 nav .tag{margin-left:auto;font-size:12px;font-weight:700;background:#2a2a2a;border:1px solid #444;border-radius:8px;padding:5px 10px;color:#ddd}
 .hero{position:relative;margin-top:-60px;padding:110px max(4vw,16px) 40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,330px);gap:40px;align-items:end;min-height:620px;overflow:hidden}
 .hero::before{content:"";position:absolute;inset:0;background:url(bg.jpg) center/cover;opacity:.55;transform:scale(1.08)}
-.hero.p2::before{background-image:url(bg2.jpg)}
+.hero.p2::before{background-image:url(bg2.jpg)}.hero.p3::before{background-image:url(bg3.jpg)}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b0b0b 0,#0b0b0bcc 38%,#0b0b0b33 70%),linear-gradient(#0b0b0b00 55%,#0b0b0b)}
 .hero>*{position:relative;z-index:1}
 .kick{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;color:#ddd}
@@ -114,7 +114,7 @@ footer{padding:30px max(4vw,16px) 50px;color:#777;font-size:13px;border-top:1px 
 @media(max-width:600px){.cform{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
-<nav><div class="logo">ESTUDIO <span>JUANITO</span></div><div class="links"><a href="#inicio">Inicio</a><a href="#peliculas">Películas</a><a href="#reparto">Actores</a></div><div class="tag">🎬 Estreno</div></nav>
+<nav><div class="logo">ESTUDIO <span>JUANITO</span></div><div class="links"><a href="#inicio">Inicio</a><a href="#peliculas">Películas</a><a href="#reparto">Actores</a></div><div class="tag">🌪️ En rodaje</div></nav>
 
 <header class="hero" id="inicio">
   <div>
@@ -130,7 +130,8 @@ footer{padding:30px max(4vw,16px) 50px;color:#777;font-size:13px;border-top:1px 
   <div class="pc"><button class="pcard" data-t="0" id="hC" aria-label="Ver la película"><img id="hI" src="poster.jpg" alt="Póster: Capitán Cartón vs Doctor Tijeras"></button></div>
 </header>
 
-<section class="band" id="reparto"><h2>Reparto de la Película 2</h2><p class="sub">Cartón Man 2 · La venganza del Doctor Tijeras</p><div class="team" id="cast2"></div>
+<section class="band" id="reparto"><h2>Reparto de la Película 3</h2><p class="sub">Cazadores de Tormentas · en rodaje</p><div class="team" id="cast3"></div>
+<h2 style="margin-top:26px">Reparto de la Película 2</h2><p class="sub">Cartón Man 2 · La venganza del Doctor Tijeras</p><div class="team" id="cast2"></div>
   <h2 style="margin-top:26px">Reparto de la Película 1</h2><p class="sub">Capitán Cartón vs Doctor Tijeras</p><div class="team" id="cast1"></div>
   <h2 style="margin-top:26px">Estudio Juanito</h2><p class="sub">Todo el equipo que se unió desde los comentarios.</p><div class="team" id="team"></div>
   <h2 style="margin-top:26px">En las próximas películas</h2><p class="sub">Ya tienen su papel reservado.</p><div class="team" id="fut"></div></section>
@@ -139,6 +140,9 @@ footer{padding:30px max(4vw,16px) 50px;color:#777;font-size:13px;border-top:1px 
     <button class="mv" id="m1" aria-label="Ver Película 1"><img src="poster.jpg" alt="Póster de la Película 1"><div class="mi"><b>Película 1</b><small>Capitán Cartón vs Doctor Tijeras</small></div></button>
     <button class="mv" id="m2" hidden aria-label="Ver Película 2"><img src="poster2.jpg" alt="Póster de la Película 2"><div class="mi"><b>Película 2</b><small>Cartón Man 2: La venganza del Doctor Tijeras</small></div></button>
     <div class="mv lock" id="m2l" aria-label="Película 2, se estrena hoy a las 2:00 p. m."><div class="q">?</div><div class="mi"><b>Película 2</b><small>Estreno: hoy, 2:00 p. m.</small><div class="clock" id="clock"><div><b id="cD">7</b><span>días</span></div><div><b id="cH">00</b><span>h</span></div><div><b id="cM">00</b><span>min</span></div><div><b id="cS">00</b><span>seg</span></div></div></div></div>
+<button class="mv" id="m3" aria-label="Ver Película 3"><img src="poster3.jpg" alt="Póster de la Película 3"><div class="mi"><b>Película 3 · en rodaje</b><small>Cazadores de Tormentas · 11 escenas</small></div></button>
+<div class="mv lock" aria-label="Película 4, próximamente"><div class="q">🐊</div><div class="mi"><b>Película 4</b><small>Krokator contra Chameleon · próximamente</small></div></div>
+<div class="mv lock" aria-label="Película 5, próximamente"><div class="q">🌪️</div><div class="mi"><b>Película 5</b><small>Película de tornados · próximamente</small></div></div>
   </div></section>
 
 
@@ -157,6 +161,8 @@ const END=new Date('2026-11-22T14:00:00-05:00').getTime();
 const FILMS={
  1:{src:'pelicula1.mp4',poster:'poster.jpg',k:'<b>PELÍCULA 1</b> 2026 · 5 escenas',t:'Capitán Cartón vs Doctor Tijeras',s:'El Doctor Tijeras destruye la ciudad de cartón y Capitán Cartón lo enfrenta en una pelea épica.',
    eps:[["Escena 1","El héroe aparece",3.0,"e1.jpg"],["Escena 2","El gran salto",5.4,"e2.jpg"],["Escena 3","¡Llega el villano!",7.4,"e3.jpg"],["Escena 4","La pelea final",12.6,"e4.jpg"],["Escena 5","El final",19.6,"e5.jpg"]]},
+ 3:{src:'pelicula3.mp4',poster:'poster3.jpg',k:'<b>PELÍCULA 3</b> 2026 · en rodaje · 11 escenas',t:'Cazadores de Tormentas',s:'Un bebé de cartón abandonado es rescatado por un cazador misterioso que lo cría persiguiendo tornados. Con el Rayo Blindado, un radar y un gatito, buscan al Devorador: el tornado que nunca se detiene... y que esconde una ciudad entera.',
+ eps:[["Escena 1","Me botaron así",0.2,"p3e1.jpg"],["Escena 2","Alguien misterioso",3.7,"p3e2.jpg"],["Escena 3","Un cazador de tormentas",8.0,"p3e3.jpg"],["Escena 4","Persiguiendo tornados",12.9,"p3e4.jpg"],["Escena 5","El Devorador",16.9,"p3e5.jpg"],["Escena 6","¡Agárrate fuerte!",24.1,"p3e6.jpg"],["Escena 7","El árbol volador",31.1,"p3e7.jpg"],["Escena 8","El Equipo Rojo",35.8,"p3e8.jpg"],["Escena 9","La ciudad del tornado",43.3,"p3e9.jpg"],["Escena 10","El pasado oscuro",48.9,"p3e10.jpg"],["Escena 11","Hombres de hielo",59.5,"p3e11.jpg"]]},
  2:{src:'pelicula2.mp4',poster:'poster2.jpg',k:'<b>PELÍCULA 2</b> 2026 · 6 escenas',t:'Cartón Man 2: La venganza del Doctor Tijeras',s:'El Doctor Tijeras vuelve más fuerte, mejora su mano con basura y destruye la ciudad otra vez. Cartón Man lo enfrenta en la batalla final.',
    eps:[["Escena 1","El villano regresa",3.5,"f2e1.jpg"],["Escena 2","Su venganza",11.7,"f2e2.jpg"],["Escena 3","La ciudad de colores",17.6,"f2e3.jpg"],["Escena 4","Mejoras de basura",24.9,"f2e4.jpg"],["Escena 5","Mi ciudad, otra vez",32.3,"f2e5.jpg"],["Escena 6","La batalla final",38.5,"f2e6.jpg"],["Post-créditos","No te vayas...",67.2,"f2e7.jpg"]]}};
 let cur=1;
@@ -166,14 +172,15 @@ function fillDet(n){const f=FILMS[n];cur=n;dI.src=f.poster;dK.innerHTML=f.k;dT.t
 const dI=document.getElementById('dI'),dK=document.getElementById('dK'),dT=document.getElementById('dT'),dS=document.getElementById('dS');
 const CAST1=[["Capitán Cartón","El héroe","#d8a968"],["Doctor Tijeras","El villano","#6a2fa0"],["Juanito","Director y creador","#1aa39a"]];
 const CAST2=[["@FernandojoseRamosmorales","Cartón Man","#e8483f",1],["@griselcampoya2019","Doctor Tijeras","#7b5bd6",1],["@NeoZonaGamer","Antihéroe","#2d8a5a"],["@gerardofonseca9076","Actor","#f39c35"],["@ELREYEKSV","Actor","#3f6fb0"],["@JohnFacha","Actor","#2d8a5a"],["@rociosalhuahuarca4603","Actriz","#7f8a96"],["@patygonzalez6629","Actriz","#4f9e3f"],["@gabrielernestomaciastoledo1735","Actor","#3a3a46"],["@estebanyto123","Actor","#2f6b78"],["@Familiaaleyquispe","Actor","#c0392b"],["@el_panafox-e3i","Actor","#d9772b"],["@BrightEyes_pe","Actor","#8e5bd6"],["@angelita-t","Actriz","#e86aa6"]];
-const FUT=[["@Zuny-w6o","Caballero","#8a8f99"],["@GeroGMB","Héroe","#e8483f"],["@GadielRosariopabon-w6u","Payaso","#e86aa6"],["@MercedesSánchezCondori","Farmea aura","#8e5bd6"],["@gerardofonseca9076","Protagonista · Cazadores de tormentas","#f39c35"]];
-const TEAM=[["@FernandojoseRamosmorales","Actor · Cartón Man","#e8483f",1],["@griselcampoya2019","Actriz · Doctor Tijeras","#7b5bd6",1],["@Juan-r6j3g","Subdirector","#e50914"],["@johanaalejandrasierrazapata","Editora","#1aa39a"],["@JUANMIGUELCASTIBLANCO","Editor","#2f6b78"],["@uri-xd-123","Edición y efectos","#3aa35a"],["@DilanRios-t4n","Edición y efectos","#3f6fb0"],["@meoxresee","Camarógrafo","#c0392b"],["@el_piojo_de_yoonchip_r5","Sonido","#d9772b"],["@AryenisPerez-g8t","Cocina","#f39c35"],["@alejandragonzalezcorrales863","Cuidadora del gato","#e86aa6"],["@FátimaVeglo","Espadachín · seguridad de la base","#8a8f99"],["@miriamperez7827","Guionista","#e86aa6"],["@cris_67nosewey","Guionista","#3aa35a"],["@gerardofonseca9076","Actor","#f39c35"],["@ELREYEKSV","Actor","#3f6fb0"],["@JohnFacha","Actor","#2d8a5a"],["@rociosalhuahuarca4603","Actriz","#7f8a96"],["@patygonzalez6629","Actriz","#4f9e3f"],["@gabrielernestomaciastoledo1735","Actor","#3a3a46"],["@estebanyto123","Actor","#2f6b78"],["@Familiaaleyquispe","Actor","#c0392b"],["@el_panafox-e3i","Actor","#d9772b"],["@BrightEyes_pe","Actor","#8e5bd6"],["@angelita-t","Actriz","#e86aa6"]];
+const CAST3=[["@gerardofonseca9076","Protagonista · el bebé de cartón","#14805a",1],["@Losfacherosdelbrawlstars","El cazador misterioso","#17151c",1],["Gatito de @uri-xd-123","Copiloto del Rayo Blindado","#9aa0a6"],["Lucho","El búho del estudio 🦉","#8a5a2e"],["El perrito","Pedido por @JesiAlguera 🐶","#c88a4a"],["@NeoZonaGamer","Ideas: lore, ciudad y hombres de hielo","#2a1c40"],["@MargottRojas-z2b","Idea: más acción","#1a4a5a"],["@LauBloxORG","Idea: picos y blindaje","#3f6fb0"],["@JesiAlguera","Actriz · ideas: armadura y perrito","#e09a3a"],["@uri-xd-123","Idea: el pasado oscuro","#6a5a4a"]];
+const FUT=[["@NeoZonaGamer","Villano · Película 4","#2a1c40"],["Krokator","Cocodrilo gigante · idea de @Juan-r6j3g","#2f7a4a"],["@Vortex-Vexx","El bro bueno","#2a6a2a"],["@JoseGuadalupeSánchezLucas","Actor","#5a9a2a"],["@Elythalaofficialworld","Idea · Película 5 de tornados","#2a3a8a"],["@Zuny-w6o","Caballero","#8a8f99"],["@GeroGMB","Héroe","#e8483f"],["@GadielRosariopabon-w6u","Payaso","#e86aa6"],["@MercedesSánchezCondori","Farmea aura","#8e5bd6"],["@gerardofonseca9076","Protagonista · Cazadores de tormentas","#f39c35"]];
+const TEAM=[["@El_capito_de_el_verdosoyt","Verificador del estudio","#2e5a2a"],["@NeoZonaGamer","Actor","#2a1c40"],["@JesiAlguera","Actriz","#e09a3a"],["@JoseGuadalupeSánchezLucas","Actor","#5a9a2a"],["@FernandojoseRamosmorales","Actor · Cartón Man","#e8483f",1],["@griselcampoya2019","Actriz · Doctor Tijeras","#7b5bd6",1],["@Juan-r6j3g","Subdirector","#e50914"],["@johanaalejandrasierrazapata","Editora","#1aa39a"],["@JUANMIGUELCASTIBLANCO","Editor","#2f6b78"],["@uri-xd-123","Edición y efectos","#3aa35a"],["@DilanRios-t4n","Edición y efectos","#3f6fb0"],["@meoxresee","Camarógrafo","#c0392b"],["@el_piojo_de_yoonchip_r5","Sonido","#d9772b"],["@AryenisPerez-g8t","Cocina","#f39c35"],["@alejandragonzalezcorrales863","Cuidadora del gato","#e86aa6"],["@FátimaVeglo","Espadachín · seguridad de la base","#8a8f99"],["@miriamperez7827","Guionista","#e86aa6"],["@cris_67nosewey","Guionista","#3aa35a"],["@gerardofonseca9076","Actor","#f39c35"],["@ELREYEKSV","Actor","#3f6fb0"],["@JohnFacha","Actor","#2d8a5a"],["@rociosalhuahuarca4603","Actriz","#7f8a96"],["@patygonzalez6629","Actriz","#4f9e3f"],["@gabrielernestomaciastoledo1735","Actor","#3a3a46"],["@estebanyto123","Actor","#2f6b78"],["@Familiaaleyquispe","Actor","#c0392b"],["@el_panafox-e3i","Actor","#d9772b"],["@BrightEyes_pe","Actor","#8e5bd6"],["@angelita-t","Actriz","#e86aa6"]];
 const ini=n=>(n.replace(/^@/,'')[0]||'?').toUpperCase();
 const mem=([n,r,c,st])=>`<div class="mem${st?' star2':''}"><span class="av" style="background:${c}">${ini(n)}</span><div><b>${n}</b><small>${st?'⭐ ':''}${r}</small></div></div>`;
-document.getElementById('cast1').innerHTML=CAST1.map(mem).join('');document.getElementById('cast2').innerHTML=CAST2.map(mem).join('');document.getElementById('fut').innerHTML=FUT.map(mem).join('');document.getElementById('team').innerHTML=TEAM.map(mem).join('');
+document.getElementById('cast1').innerHTML=CAST1.map(mem).join('');document.getElementById('cast2').innerHTML=CAST2.map(mem).join('');document.getElementById('fut').innerHTML=FUT.map(mem).join('');document.getElementById('team').innerHTML=TEAM.map(mem).join('');document.getElementById('cast3').innerHTML=CAST3.map(mem).join('');
 const det=document.getElementById('det');
 document.getElementById('m1').addEventListener('click',()=>{fillDet(1);det.classList.add('on')});
-document.getElementById('m2').addEventListener('click',()=>{fillDet(2);det.classList.add('on')});
+document.getElementById('m2').addEventListener('click',()=>{fillDet(2);det.classList.add('on')});document.getElementById('m3').addEventListener('click',()=>{fillDet(3);det.classList.add('on')});
 document.getElementById('dx').addEventListener('click',()=>det.classList.remove('on'));
 det.addEventListener('click',e=>{if(e.target===det)det.classList.remove('on')});
 const pl=document.getElementById('pl'),v=document.getElementById('vid');
@@ -198,7 +205,13 @@ function release(){rel=true;HERO=2;document.getElementById('m2').hidden=false;do
   document.getElementById('hS').textContent='El Doctor Tijeras vuelve con una mano mejorada con basura y destruye la ciudad otra vez. Cartón Man lo enfrenta en la batalla final. Hecha con todo el equipo que se unió desde los comentarios.';
   document.getElementById('hI').src='poster2.jpg';document.getElementById('hI').alt='Póster: Cartón Man 2';
   document.getElementById('iT').textContent='Cartón Man 2: La venganza del Doctor Tijeras';document.getElementById('iS').textContent='La segunda película de Estudio Juanito. Con subdirector, editores, camarógrafo, sonido, cocina y hasta una cuidadora para el gato: todo el equipo llegó desde los comentarios, y cada like, comentario y suscriptor pagó la batalla final.';
-  document.querySelector('.hero').classList.add('p2')}
+  document.querySelector('.hero').classList.add('p2');p3()}
+function p3(){HERO=3;document.querySelector('.hero').classList.add('p3');document.getElementById('hK').innerHTML='<b>EN RODAJE</b> Película 3 · Estudio Juanito';
+  document.getElementById('hT').innerHTML='<span class="a">Cazadores</span><span class="v">de</span><span class="b">Tormentas</span>';
+  document.getElementById('hM').innerHTML='<span class="ok">En rodaje</span><span>2026</span><span>Todo público</span><span>1 min 13 s</span><span>11 escenas (y contando)</span>';
+  document.getElementById('hS').textContent=FILMS[3].s+' Cada día se graban escenas nuevas con las ideas de los comentarios.';
+  document.getElementById('hI').src='poster3.jpg';document.getElementById('hI').alt='Póster: Cazadores de Tormentas';
+  document.getElementById('iT').textContent='Cazadores de Tormentas';document.getElementById('iS').textContent='La tercera película de Estudio Juanito, protagonizada por @gerardofonseca9076 como el bebé de cartón. Se graba día a día en la serie: el Rayo Blindado, el Radar Doppler, la armadura con picos, el gatito, el perrito y el búho Lucho llegaron gracias a cada like, comentario y suscriptor. Después vienen la Película 4, Krokator contra Chameleon, y la Película 5 de tornados.'}
 function tick(){if(rel)return;if(PRE||Date.now()>=END){release();return}let s=Math.max(0,Math.floor((END-Date.now())/1000));const d=Math.floor(s/86400);s-=d*86400;const h=Math.floor(s/3600);s-=h*3600;const m=Math.floor(s/60);s-=m*60;
   cD.textContent=d;cH.textContent=pad(h);cM.textContent=pad(m);cS.textContent=pad(s)}
 tick();setInterval(tick,1000);
