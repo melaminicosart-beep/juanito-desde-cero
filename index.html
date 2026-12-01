@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Estudio Juanito · Juanito desde Cero</title><meta name="description" content="Estudio Juanito: las películas hechas por Juanito y la comunidad de Juanito desde Cero. Película 1: Capitán Cartón vs Doctor Tijeras. Película 2: Cartón Man 2, la venganza del Doctor Tijeras. Película 3: en desarrollo."><meta property="og:title" content="Estudio Juanito"><meta property="og:image" content="poster.jpg">
+<title>Estudio Juanito · Juanito desde Cero</title><meta name="description" content="Estudio Juanito: las películas hechas por Juanito y la comunidad de Juanito desde Cero. Película 1: Capitán Cartón vs Doctor Tijeras. Película 2: Cartón Man 2, la venganza del Doctor Tijeras. Película 3: Cazadores de Tormentas."><meta property="og:title" content="Estudio Juanito"><meta property="og:image" content="poster.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
@@ -114,7 +114,7 @@ footer{padding:30px max(4vw,16px) 50px;color:#777;font-size:13px;border-top:1px 
 @media(max-width:600px){.cform{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style></head><body>
-<nav><div class="logo">ESTUDIO <span>JUANITO</span></div><div class="links"><a href="#inicio">Inicio</a><a href="#peliculas">Películas</a><a href="#reparto">Actores</a></div><div class="tag">🛠️ En desarrollo</div></nav>
+<nav><div class="logo">ESTUDIO <span>JUANITO</span></div><div class="links"><a href="#inicio">Inicio</a><a href="#peliculas">Películas</a><a href="#reparto">Actores</a></div><div class="tag">🍿 Estreno: Película 3</div></nav>
 
 <header class="hero" id="inicio">
   <div>
@@ -130,7 +130,7 @@ footer{padding:30px max(4vw,16px) 50px;color:#777;font-size:13px;border-top:1px 
   <div class="pc"><button class="pcard" data-t="0" id="hC" aria-label="Ver la película"><img id="hI" src="poster.jpg" alt="Póster: Capitán Cartón vs Doctor Tijeras"></button></div>
 </header>
 
-<section class="band" id="reparto"><h2>Reparto de la Película 3</h2><p class="sub">Título no especificado · en desarrollo</p><div class="team" id="cast3"></div>
+<section class="band" id="reparto"><h2>Reparto de la Película 3</h2><p class="sub">Cazadores de Tormentas · ¡ya en estreno!</p><div class="team" id="cast3"></div>
 <h2 style="margin-top:26px">Reparto de la Película 2</h2><p class="sub">Cartón Man 2 · La venganza del Doctor Tijeras</p><div class="team" id="cast2"></div>
   <h2 style="margin-top:26px">Reparto de la Película 1</h2><p class="sub">Capitán Cartón vs Doctor Tijeras</p><div class="team" id="cast1"></div>
   <h2 style="margin-top:26px">Estudio Juanito</h2><p class="sub">Todo el equipo que se unió desde los comentarios.</p><div class="team" id="team"></div>
@@ -140,7 +140,7 @@ footer{padding:30px max(4vw,16px) 50px;color:#777;font-size:13px;border-top:1px 
     <button class="mv" id="m1" aria-label="Ver Película 1"><img src="poster.jpg" alt="Póster de la Película 1"><div class="mi"><b>Película 1</b><small>Capitán Cartón vs Doctor Tijeras</small></div></button>
     <button class="mv" id="m2" hidden aria-label="Ver Película 2"><img src="poster2.jpg" alt="Póster de la Película 2"><div class="mi"><b>Película 2</b><small>Cartón Man 2: La venganza del Doctor Tijeras</small></div></button>
     <div class="mv lock" id="m2l" aria-label="Película 2, se estrena hoy a las 2:00 p. m."><div class="q">?</div><div class="mi"><b>Película 2</b><small>Estreno: hoy, 2:00 p. m.</small><div class="clock" id="clock"><div><b id="cD">7</b><span>días</span></div><div><b id="cH">00</b><span>h</span></div><div><b id="cM">00</b><span>min</span></div><div><b id="cS">00</b><span>seg</span></div></div></div></div>
-<button class="mv" id="m3" aria-label="Ver Película 3"><img src="poster3.jpg" alt="Póster de la Película 3"><div class="mi"><b>Película 3 · ???</b><small>🛠️ En desarrollo · título no especificado</small></div></button>
+<button class="mv" id="m3" aria-label="Ver Película 3"><img src="poster3.jpg" alt="Póster de Cazadores de Tormentas"><div class="mi"><b>Cazadores de Tormentas</b><small>🍿 ¡Estreno! · Película 3</small></div></button>
 <div class="mv lock" aria-label="Película 4, próximamente"><div class="q">🐊</div><div class="mi"><b>Película 4</b><small>Krokator contra Chameleon · próximamente</small></div></div>
 <div class="mv lock" aria-label="Película 5, próximamente"><div class="q">🌪️</div><div class="mi"><b>Película 5</b><small>Película de tornados · próximamente</small></div></div>
   </div></section>
@@ -162,7 +162,9 @@ const FILMS={
  1:{src:'pelicula1.mp4',poster:'poster.jpg',k:'<b>PELÍCULA 1</b> 2026 · 5 escenas',t:'Capitán Cartón vs Doctor Tijeras',s:'El Doctor Tijeras destruye la ciudad de cartón y Capitán Cartón lo enfrenta en una pelea épica.',
    eps:[["Escena 1","El héroe aparece",3.0,"e1.jpg"],["Escena 2","El gran salto",5.4,"e2.jpg"],["Escena 3","¡Llega el villano!",7.4,"e3.jpg"],["Escena 4","La pelea final",12.6,"e4.jpg"],["Escena 5","El final",19.6,"e5.jpg"]]},
  2:{src:'pelicula2.mp4',poster:'poster2.jpg',k:'<b>PELÍCULA 2</b> 2026 · 6 escenas',t:'Cartón Man 2: La venganza del Doctor Tijeras',s:'El Doctor Tijeras vuelve más fuerte, mejora su mano con basura y destruye la ciudad otra vez. Cartón Man lo enfrenta en la batalla final.',
-   eps:[["Escena 1","El villano regresa",3.5,"f2e1.jpg"],["Escena 2","Su venganza",11.7,"f2e2.jpg"],["Escena 3","La ciudad de colores",17.6,"f2e3.jpg"],["Escena 4","Mejoras de basura",24.9,"f2e4.jpg"],["Escena 5","Mi ciudad, otra vez",32.3,"f2e5.jpg"],["Escena 6","La batalla final",38.5,"f2e6.jpg"],["Post-créditos","No te vayas...",67.2,"f2e7.jpg"]]}};
+   eps:[["Escena 1","El villano regresa",3.5,"f2e1.jpg"],["Escena 2","Su venganza",11.7,"f2e2.jpg"],["Escena 3","La ciudad de colores",17.6,"f2e3.jpg"],["Escena 4","Mejoras de basura",24.9,"f2e4.jpg"],["Escena 5","Mi ciudad, otra vez",32.3,"f2e5.jpg"],["Escena 6","La batalla final",38.5,"f2e6.jpg"],["Post-créditos","No te vayas...",67.2,"f2e7.jpg"]]},
+ 3:{src:'pelicula3.mp4',poster:'poster3.jpg',k:'<b>PELÍCULA 3</b> 2026 · 15 escenas',t:'Cazadores de Tormentas',s:'Un bebé de cartón abandonado es rescatado por alguien misterioso: un cazador de tormentas. Con el Rayo Blindado, el Equipo Rojo y El Coloso, enfrentan al tornado más grande de todos: el Devorador.',
+   eps:[["Escena 1", "Abandonado", 4.5, "f3e1.jpg"], ["Escena 2", "Alguien misterioso", 8.0, "f3e2.jpg"], ["Escena 3", "El cazador de tormentas", 12.4, "f3e3.jpg"], ["Escena 4", "El Rayo Blindado", 17.2, "f3e4.jpg"], ["Escena 5", "El radar", 21.2, "f3e5.jpg"], ["Escena 6", "El Devorador", 28.4, "f3e6.jpg"], ["Escena 7", "El árbol volador", 35.4, "f3e7.jpg"], ["Escena 8", "El Equipo Rojo", 40.1, "f3e8.jpg"], ["Escena 9", "La ciudad en el tornado", 47.6, "f3e9.jpg"], ["Escena 10", "El pasado oscuro", 53.2, "f3e10.jpg"], ["Escena 11", "Hombres de hielo", 63.8, "f3e11.jpg"], ["Escena 12", "Pelea contra el hielo", 77.6, "f3e12.jpg"], ["Escena 13", "Llega El Coloso", 86.9, "f3e13.jpg"], ["Escena 14", "El corazón del Devorador", 99.4, "f3e14.jpg"], ["Escena 15", "El gran final", 111.1, "f3e15.jpg"], ["Post-créditos", "El Doctor Tijeras volverá", 135.7, "f3e16.jpg"]]}};
 let cur=1;
 function dev3(){dI.src='poster3.jpg';dK.innerHTML='<b>PELÍCULA 3</b> 2026 · en desarrollo';dT.textContent='???';dS.textContent='Título no especificado. La película todavía está en desarrollo: se graba día a día en la serie con las ideas de los comentarios. ¡Pronto podrás verla aquí!';document.getElementById('dP').style.display='none';document.querySelector('#det h4').textContent='Reparto';const E=document.getElementById('eps');E.style.display='block';E.innerHTML='<div class="team">'+CAST3.map(mem).join('')+'</div>'}
 function fillDet(n){document.getElementById('dP').style.display='';document.getElementById('eps').style.display='';document.querySelector('#det h4').textContent='Escenas';const f=FILMS[n];cur=n;dI.src=f.poster;dK.innerHTML=f.k;dT.textContent=f.t;dS.textContent=f.s;
@@ -179,13 +181,13 @@ const mem=([n,r,c,st])=>`<div class="mem${st?' star2':''}"><span class="av" styl
 document.getElementById('cast1').innerHTML=CAST1.map(mem).join('');document.getElementById('cast2').innerHTML=CAST2.map(mem).join('');document.getElementById('fut').innerHTML=FUT.map(mem).join('');document.getElementById('team').innerHTML=TEAM.map(mem).join('');document.getElementById('cast3').innerHTML=CAST3.map(mem).join('');
 const det=document.getElementById('det');
 document.getElementById('m1').addEventListener('click',()=>{fillDet(1);det.classList.add('on')});
-document.getElementById('m2').addEventListener('click',()=>{fillDet(2);det.classList.add('on')});document.getElementById('m3').addEventListener('click',()=>{dev3();det.classList.add('on')});
+document.getElementById('m2').addEventListener('click',()=>{fillDet(2);det.classList.add('on')});document.getElementById('m3').addEventListener('click',()=>{fillDet(3);det.classList.add('on')});
 document.getElementById('dx').addEventListener('click',()=>det.classList.remove('on'));
 det.addEventListener('click',e=>{if(e.target===det)det.classList.remove('on')});
 const pl=document.getElementById('pl'),v=document.getElementById('vid');
 function open(t,n){if(n)cur=n;const want=FILMS[cur].src;if(v.getAttribute('src')!==want){v.src=want;v.poster=FILMS[cur].poster}pl.classList.add('on');try{v.currentTime=t}catch(e){}const p=v.play();if(p&&p.catch)p.catch(()=>{})}
 function close(){v.pause();pl.classList.remove('on')}
-['hP','hC'].forEach(i=>document.getElementById(i).addEventListener('click',()=>{if(HERO===3){dev3();det.classList.add('on')}else open(0,HERO)}));
+['hP','hC'].forEach(i=>document.getElementById(i).addEventListener('click',()=>{open(0,HERO)}));
 document.getElementById('dP').addEventListener('click',()=>open(0));
 let HERO=1;fillDet(1);
 document.getElementById('cls').addEventListener('click',close);
@@ -205,13 +207,13 @@ function release(){rel=true;HERO=2;document.getElementById('m2').hidden=false;do
   document.getElementById('hI').src='poster2.jpg';document.getElementById('hI').alt='Póster: Cartón Man 2';
   document.getElementById('iT').textContent='Cartón Man 2: La venganza del Doctor Tijeras';document.getElementById('iS').textContent='La segunda película de Estudio Juanito. Con subdirector, editores, camarógrafo, sonido, cocina y hasta una cuidadora para el gato: todo el equipo llegó desde los comentarios, y cada like, comentario y suscriptor pagó la batalla final.';
   document.querySelector('.hero').classList.add('p2');p3()}
-function p3(){HERO=3;document.querySelector('.hero').classList.add('p3');document.getElementById('hK').innerHTML='<b>EN DESARROLLO</b> Película 3 · Estudio Juanito';
-  document.getElementById('hT').innerHTML='<span class="a">???</span>';
-  document.getElementById('hM').innerHTML='<span class="ok">En desarrollo</span><span>2026</span><span>Todo público</span><span>Título no especificado</span>';
-  document.getElementById('hS').textContent='La tercera película de Estudio Juanito todavía está en desarrollo. Se graba día a día en la serie con las ideas de los comentarios. Mira abajo a todo el reparto.';
-  document.getElementById('hP').innerHTML='🛠️ En desarrollo';
-  document.getElementById('hI').src='poster3.jpg';document.getElementById('hI').alt='Póster: Película 3, título no especificado';
-  document.getElementById('iT').textContent='Película 3 · ???';document.getElementById('iS').textContent='Título no especificado. La tercera película de Estudio Juanito está en desarrollo, y cada like, comentario y suscriptor ayuda a terminarla. Después vienen la Película 4, Krokator contra Chameleon, y la Película 5 de tornados.'}
+function p3(){HERO=3;document.querySelector('.hero').classList.add('p3');document.getElementById('hK').innerHTML='<b>ESTRENO</b> Película 3 · Estudio Juanito';
+  document.getElementById('hT').innerHTML='<span class="a">Cazadores</span><span class="v">de</span><span class="b">Tormentas</span>';
+  document.getElementById('hM').innerHTML='<span class="ok">Nuevo</span><span>2026</span><span>Todo público</span><span>2 min 25 s</span><span>15 escenas + post-créditos</span>';
+  document.getElementById('hS').textContent='Un bebé de cartón abandonado es rescatado por alguien misterioso: un cazador de tormentas. Juntos, con el Rayo Blindado, el Equipo Rojo y El Coloso, enfrentan al Devorador, el tornado más grande de todos.';
+  document.getElementById('hP').innerHTML='▶ Reproducir';
+  document.getElementById('hI').src='poster3.jpg';document.getElementById('hI').alt='Póster: Cazadores de Tormentas';
+  document.getElementById('iT').textContent='Cazadores de Tormentas';document.getElementById('iS').textContent='La tercera película de Estudio Juanito, grabada día a día con las ideas de los comentarios: el bebé de cartón, el misterioso, el Equipo Rojo, los hombres de hielo y El Coloso. Después vienen la Película 4, Krokator contra Chameleon, y la Película 5 de tornados.'}
 function tick(){if(rel)return;if(PRE||Date.now()>=END){release();return}let s=Math.max(0,Math.floor((END-Date.now())/1000));const d=Math.floor(s/86400);s-=d*86400;const h=Math.floor(s/3600);s-=h*3600;const m=Math.floor(s/60);s-=m*60;
   cD.textContent=d;cH.textContent=pad(h);cM.textContent=pad(m);cS.textContent=pad(s)}
 tick();setInterval(tick,1000);
